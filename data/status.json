@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-11-28T20:57:51.436657Z",
+  "run_time": "2026-11-29T21:20:04.828293Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 18,
-  "open": 3925,
-  "new_today": 9,
-  "removed_today": 8,
+  "days_with_success": 19,
+  "open": 3924,
+  "new_today": 0,
+  "removed_today": 1,
   "sources": [
     {
       "name": "crexi",
@@ -79,7 +79,7 @@
     {
       "name": "turner_townsend",
       "ok": true,
-      "count": 3603
+      "count": 3602
     },
     {
       "name": "svn_lord_partners",
