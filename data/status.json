@@ -1,9 +1,9 @@
 {
-  "run_time": "2026-12-05T21:18:53.323025Z",
+  "run_time": "2026-12-06T21:19:51.204115Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 24,
-  "open": 3962,
-  "new_today": 19,
+  "days_with_success": 25,
+  "open": 3961,
+  "new_today": 7,
   "removed_today": 8,
   "sources": [
     {
@@ -74,12 +74,12 @@
     {
       "name": "colliers",
       "ok": true,
-      "count": 77
+      "count": 78
     },
     {
       "name": "turner_townsend",
       "ok": true,
-      "count": 3650
+      "count": 3648
     },
     {
       "name": "svn_lord_partners",
