@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-12T06:35:08.702192Z",
+  "run_time": "2026-12-13T05:14:43.980690Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 30,
+  "days_with_success": 31,
   "open": 3915,
-  "new_today": 150,
-  "removed_today": 164,
+  "new_today": 0,
+  "removed_today": 0,
   "sources": [
     {
       "name": "crexi",
