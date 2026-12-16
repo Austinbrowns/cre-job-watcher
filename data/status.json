@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-16T06:35:54.107408Z",
+  "run_time": "2026-12-16T21:46:42.630157Z",
   "first_run_date": "2026-11-10",
   "days_with_success": 34,
-  "open": 3887,
-  "new_today": 73,
-  "removed_today": 87,
+  "open": 3911,
+  "new_today": 144,
+  "removed_today": 135,
   "sources": [
     {
       "name": "crexi",
@@ -14,7 +14,7 @@
     {
       "name": "northmarq",
       "ok": true,
-      "count": 14
+      "count": 15
     },
     {
       "name": "sands_investment_group",
@@ -24,22 +24,22 @@
     {
       "name": "flexential",
       "ok": true,
-      "count": 21
+      "count": 19
     },
     {
       "name": "centennial",
       "ok": true,
-      "count": 14
+      "count": 15
     },
     {
       "name": "pma",
       "ok": true,
-      "count": 6
+      "count": 8
     },
     {
       "name": "tpg",
       "ok": true,
-      "count": 8
+      "count": 9
     },
     {
       "name": "pretium",
@@ -74,12 +74,12 @@
     {
       "name": "colliers",
       "ok": true,
-      "count": 73
+      "count": 74
     },
     {
       "name": "turner_townsend",
       "ok": true,
-      "count": 3588
+      "count": 3608
     },
     {
       "name": "svn_lord_partners",
