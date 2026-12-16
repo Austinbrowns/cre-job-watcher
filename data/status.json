@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-15T10:51:22.863905Z",
+  "run_time": "2026-12-16T06:35:54.107408Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 33,
-  "open": 3901,
-  "new_today": 84,
-  "removed_today": 90,
+  "days_with_success": 34,
+  "open": 3887,
+  "new_today": 73,
+  "removed_today": 87,
   "sources": [
     {
       "name": "crexi",
@@ -29,7 +29,7 @@
     {
       "name": "centennial",
       "ok": true,
-      "count": 15
+      "count": 14
     },
     {
       "name": "pma",
@@ -69,17 +69,17 @@
     {
       "name": "eq_bank",
       "ok": true,
-      "count": 61
+      "count": 62
     },
     {
       "name": "colliers",
       "ok": true,
-      "count": 71
+      "count": 73
     },
     {
       "name": "turner_townsend",
       "ok": true,
-      "count": 3604
+      "count": 3588
     },
     {
       "name": "svn_lord_partners",
