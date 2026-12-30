@@ -1,10 +1,10 @@
 {
-  "run_time": "2026-12-29T20:48:55.719784Z",
+  "run_time": "2026-12-30T20:16:27.107357Z",
   "first_run_date": "2026-11-10",
-  "days_with_success": 47,
-  "open": 3897,
-  "new_today": 39,
-  "removed_today": 42,
+  "days_with_success": 48,
+  "open": 3893,
+  "new_today": 26,
+  "removed_today": 30,
   "sources": [
     {
       "name": "crexi",
@@ -14,7 +14,7 @@
     {
       "name": "northmarq",
       "ok": true,
-      "count": 14
+      "count": 13
     },
     {
       "name": "sands_investment_group",
@@ -69,7 +69,7 @@
     {
       "name": "eq_bank",
       "ok": true,
-      "count": 57
+      "count": 58
     },
     {
       "name": "colliers",
@@ -79,7 +79,7 @@
     {
       "name": "turner_townsend",
       "ok": true,
-      "count": 3616
+      "count": 3612
     },
     {
       "name": "svn_lord_partners",
